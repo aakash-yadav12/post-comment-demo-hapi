@@ -1,0 +1,6 @@
+node_modules/       # dependency directory, always ignore
+.env                # environment secrets
+npm-debug.log       # npm logs
+yarn-error.log      # yarn logs
+config/development.json # good if it contains sensitive dev config
+package-lock.json

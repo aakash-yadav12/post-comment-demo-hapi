@@ -1,0 +1,9 @@
+{
+    "SERVER": {
+        "HOST": "localhost",
+        "PORT": "3000",
+        "DB_URL": "mongodb://localhost:27017/myDatabase",
+        "SECRET_KEY": "Aakash@47",
+        "EXPIRED_TOKEN": "1d"
+    }
+}
